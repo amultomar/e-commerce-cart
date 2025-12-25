@@ -1,6 +1,6 @@
 import { Routes, Route, Navigate } from "react-router-dom";
 
-import Navbar from "./components/Common/Navbar";
+import Navbar from "./components/common/Navbar";
 import Login from "./pages/auth/Login";
 import Home from "./pages/home/Home";
 import Cart from "./pages/cart/Cart";
